@@ -1,0 +1,8 @@
+C:\Users\HH TRADERS\mcino-Introduction-to-Git-and-GitHub>git checkout main
+Switched to branch 'main'
+
+C:\Users\HH TRADERS\mcino-Introduction-to-Git-and-GitHub>git merge bug-fix-typo
+Updating ad95b0a..07567d0
+Fast-forward
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
